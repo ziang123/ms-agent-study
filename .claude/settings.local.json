@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.claude.com)",
+      "mcp__grok-search__plan_intent",
+      "mcp__grok-search__plan_complexity",
+      "mcp__grok-search__plan_sub_query",
+      "mcp__grok-search__plan_search_term",
+      "mcp__grok-search__plan_tool_mapping",
+      "mcp__grok-search__web_search",
+      "mcp__grok-search__web_fetch",
+      "Bash(python *)",
+      "Bash(head -n 544 ms_agent/skill/catalog.py)",
+      "Bash(mv /tmp/catalog_fixed.py ms_agent/skill/catalog.py)",
+      "Bash(head -595 ms_agent/tools/findata/baostock_source.py)",
+      "Bash(cp /tmp/baostock_source_clean.py ms_agent/tools/findata/baostock_source.py)",
+      "Bash(python3 -c \"import ast; ast.parse\\(open\\('ms_agent/tools/findata/baostock_source.py'\\).read\\(\\)\\); print\\('syntax OK'\\)\")",
+      "Bash(python3 -c \"import ast; ast.parse\\(open\\('ms_agent/tools/todolist_tool.py'\\).read\\(\\)\\); print\\('syntax OK'\\)\")",
+      "Bash(head -266 ms_agent/memory/condenser/code_condenser.py)",
+      "Bash(cp /tmp/cc_clean.py ms_agent/memory/condenser/code_condenser.py)",
+      "Bash(python3 -c \"import ast; ast.parse\\(open\\('ms_agent/memory/condenser/code_condenser.py'\\).read\\(\\)\\); print\\('syntax OK'\\)\")",
+      "Bash(python3 *)",
+      "Bash(head -414 ms_agent/utils/rate_limiter.py)",
+      "Bash(cp /tmp/rl_clean.py ms_agent/utils/rate_limiter.py)",
+      "WebFetch(domain:zhuanlan.zhihu.com)"
+    ]
+  }
+}
